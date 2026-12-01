@@ -1,0 +1,45 @@
+{
+  "patients": 30805,
+  "images": 112120,
+  "split_images": {
+    "train": 90276,
+    "test": 11275,
+    "validation": 10569
+  },
+  "target_positive_labels": {
+    "test": {
+      "Pneumothorax": 619,
+      "Pleural Effusion": 1470,
+      "Cardiomegaly": 276,
+      "Atelectasis": 1122,
+      "Pulmonary Edema": 269
+    },
+    "train": {
+      "Pneumothorax": 4298,
+      "Pleural Effusion": 10495,
+      "Cardiomegaly": 2188,
+      "Atelectasis": 9326,
+      "Pulmonary Edema": 1859
+    },
+    "validation": {
+      "Pneumothorax": 385,
+      "Pleural Effusion": 1352,
+      "Cardiomegaly": 312,
+      "Atelectasis": 1111,
+      "Pulmonary Edema": 175
+    }
+  },
+  "ignored_non_target_labels": [
+    "Consolidation",
+    "Emphysema",
+    "Fibrosis",
+    "Hernia",
+    "Infiltration",
+    "Mass",
+    "Nodule",
+    "Pleural_Thickening",
+    "Pneumonia"
+  ],
+  "label_source": "NIH ChestX-ray14 report-mined labels",
+  "label_caveat": "NIH labels are report-mined and are not adjudicated clinical negatives."
+}

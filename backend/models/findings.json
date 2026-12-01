@@ -1,0 +1,19 @@
+{
+  "model_file": "pulmoai_six_findings.keras",
+  "format": "Keras v3 archive",
+  "input": {
+    "shape": [null, 320, 320, 3],
+    "color": "RGB",
+    "pixel_range": "0..255",
+    "preprocessing": "Preserve aspect ratio and pad to 320x320; the model applies 1/255 scaling and ImageNet normalization internally."
+  },
+  "outputs_in_order": [
+    "Pneumothorax",
+    "Pleural Effusion",
+    "Cardiomegaly",
+    "Atelectasis",
+    "Pulmonary Edema",
+    "Pneumonia"
+  ],
+  "output_type": "Six independent sigmoid probabilities; this is not a NORMAL-vs-PNEUMONIA classifier. Research prototype, not validated for clinical diagnosis."
+}

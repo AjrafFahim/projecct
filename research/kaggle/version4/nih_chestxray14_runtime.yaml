@@ -1,0 +1,25 @@
+seed: 42
+data_root: /kaggle/input/datasets/nih-chest-xrays/data
+metadata_filename: Data_Entry_2017.csv
+image_size: 320
+batch_size: 8
+num_workers: 2
+epochs: 12
+learning_rate: 0.0001
+weight_decay: 0.0001
+patience: 4
+model_name: densenet121
+pretrained: false
+class_weighted_loss: true
+use_amp: true
+train_fraction: 0.8
+validation_fraction: 0.1
+test_fraction: 0.1
+output_dir: /kaggle/working/pulmoai/densenet121
+findings:
+- Pneumothorax
+- Effusion
+- Cardiomegaly
+- Atelectasis
+- Edema
+verify_all_images: false

@@ -1,0 +1,13 @@
+# In Kaggle, use the preinstalled torch/torchvision when possible. For local
+# CUDA setup, install the matching CUDA wheel from the official PyTorch selector
+# before installing the remaining packages in this file.
+torch>=2.14,<2.16
+torchvision>=0.29,<0.31
+numpy>=2.0,<3
+pandas>=2.2,<4
+Pillow>=11,<13
+scikit-learn>=1.6,<2
+PyYAML>=6,<7
+matplotlib>=3.9,<4
+streamlit>=1.40,<2
+pytest>=8,<10

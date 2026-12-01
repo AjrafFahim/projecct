@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+numpy>=1.26
+Pillow>=10.0
+opencv-python-headless>=4.9
+reportlab>=4.2
+matplotlib>=3.8
+pymongo>=4.7
+python-dotenv>=1.0
+tensorflow>=2.15
+pydicom>=3.0,<4
+pylibjpeg[all]>=2.0
+pyjpegls>=1.4

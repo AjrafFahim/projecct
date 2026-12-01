@@ -1,0 +1,165 @@
+{
+  "per_finding": {
+    "Pneumothorax": {
+      "threshold": 0.83,
+      "positive_count": 619,
+      "negative_count": 10656,
+      "auroc": 0.8633441852595729,
+      "auprc": 0.3646156071627809,
+      "brier_score": 0.1365630963808401,
+      "expected_calibration_error_10_bins": 0.23562779062867426,
+      "sensitivity": 0.49434571890145396,
+      "specificity": 0.9504504504504504,
+      "precision": 0.3669064748201439,
+      "recall": 0.49434571890145396,
+      "f1": 0.4211975223675155,
+      "confusion_matrix": {
+        "tn": 10128,
+        "fp": 528,
+        "fn": 313,
+        "tp": 306
+      }
+    },
+    "Pleural Effusion": {
+      "threshold": 0.72,
+      "positive_count": 1470,
+      "negative_count": 9805,
+      "auroc": 0.8708428297377084,
+      "auprc": 0.5173965281448731,
+      "brier_score": 0.14923094169184223,
+      "expected_calibration_error_10_bins": 0.20959717310386858,
+      "sensitivity": 0.6312925170068027,
+      "specificity": 0.8922998470168282,
+      "precision": 0.46774193548387094,
+      "recall": 0.6312925170068027,
+      "f1": 0.5373480023161552,
+      "confusion_matrix": {
+        "tn": 8749,
+        "fp": 1056,
+        "fn": 542,
+        "tp": 928
+      }
+    },
+    "Cardiomegaly": {
+      "threshold": 0.8499999999999999,
+      "positive_count": 276,
+      "negative_count": 10999,
+      "auroc": 0.9106112742792163,
+      "auprc": 0.28556661492249996,
+      "brier_score": 0.07471449286747113,
+      "expected_calibration_error_10_bins": 0.13382603540223614,
+      "sensitivity": 0.4420289855072464,
+      "specificity": 0.9750886444222202,
+      "precision": 0.30808080808080807,
+      "recall": 0.4420289855072464,
+      "f1": 0.3630952380952381,
+      "confusion_matrix": {
+        "tn": 10725,
+        "fp": 274,
+        "fn": 154,
+        "tp": 122
+      }
+    },
+    "Atelectasis": {
+      "threshold": 0.71,
+      "positive_count": 1122,
+      "negative_count": 10153,
+      "auroc": 0.7967856501410768,
+      "auprc": 0.3221698506445556,
+      "brier_score": 0.17530744956846311,
+      "expected_calibration_error_10_bins": 0.25928698863925004,
+      "sensitivity": 0.43493761140819964,
+      "specificity": 0.8923470895301882,
+      "precision": 0.30866540164452877,
+      "recall": 0.43493761140819964,
+      "f1": 0.3610802811690714,
+      "confusion_matrix": {
+        "tn": 9060,
+        "fp": 1093,
+        "fn": 634,
+        "tp": 488
+      }
+    },
+    "Pulmonary Edema": {
+      "threshold": 0.8899999999999999,
+      "positive_count": 269,
+      "negative_count": 11006,
+      "auroc": 0.9019235536952808,
+      "auprc": 0.1774185553860348,
+      "brier_score": 0.11165865632983948,
+      "expected_calibration_error_10_bins": 0.17869578778082934,
+      "sensitivity": 0.22676579925650558,
+      "specificity": 0.9777394148646193,
+      "precision": 0.19934640522875818,
+      "recall": 0.22676579925650558,
+      "f1": 0.21217391304347827,
+      "confusion_matrix": {
+        "tn": 10761,
+        "fp": 245,
+        "fn": 208,
+        "tp": 61
+      }
+    },
+    "Pneumonia": {
+      "threshold": 0.5099999999999999,
+      "positive_count": 145,
+      "negative_count": 11130,
+      "auroc": 0.7233231093348204,
+      "auprc": 0.03903981745908747,
+      "brier_score": 0.07574462191185775,
+      "expected_calibration_error_10_bins": 0.19425440032737215,
+      "sensitivity": 0.2620689655172414,
+      "specificity": 0.9261455525606469,
+      "precision": 0.044186046511627906,
+      "recall": 0.2620689655172414,
+      "f1": 0.07562189054726368,
+      "confusion_matrix": {
+        "tn": 10308,
+        "fp": 822,
+        "fn": 107,
+        "tp": 38
+      }
+    }
+  },
+  "macro_auroc": 0.8444717670746126,
+  "macro_auprc": 0.2843678289533053,
+  "macro_precision": 0.28248784529495624,
+  "macro_recall": 0.41523993293290834,
+  "macro_f1": 0.32841947458978704,
+  "micro_precision": 0.32595202147290725,
+  "micro_recall": 0.4980774160471674,
+  "micro_f1": 0.3940377205435003,
+  "model_name": "densenet121",
+  "patient_bootstrap_auroc_95ci": {
+    "Pneumothorax": {
+      "low_95": 0.815130618718456,
+      "high_95": 0.8905248303095538,
+      "valid_replicates": 100
+    },
+    "Pleural Effusion": {
+      "low_95": 0.8536619216909886,
+      "high_95": 0.8867486177266577,
+      "valid_replicates": 100
+    },
+    "Cardiomegaly": {
+      "low_95": 0.888577175234606,
+      "high_95": 0.9272762107787704,
+      "valid_replicates": 100
+    },
+    "Atelectasis": {
+      "low_95": 0.7765878855092023,
+      "high_95": 0.8098185228698996,
+      "valid_replicates": 100
+    },
+    "Pulmonary Edema": {
+      "low_95": 0.8835175533632376,
+      "high_95": 0.9206724201775941,
+      "valid_replicates": 100
+    },
+    "Pneumonia": {
+      "low_95": 0.6939500922428663,
+      "high_95": 0.7625317925524422,
+      "valid_replicates": 100
+    }
+  }
+}

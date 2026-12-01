@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');*{box-sizing:border-box}body{margin:0;background:#f5f8fa;color:#102b3f;font-family:'DM Sans',sans-serif}header{height:76px;padding:0 max(5vw,28px);display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid #dde7ec;position:sticky;top:0;z-index:5}.brand{font:800 22px Manrope;display:flex;gap:9px;align-items:center;color:#083d5d;cursor:pointer}.brand svg{color:#05a7a0}.brand small{font:500 10px 'DM Sans';padding:4px 6px;border-radius:5px;background:#e7f7f5;color:#087b78}nav{display:flex;gap:8px}button{border:1px solid #cbd9e1;background:white;color:#18445d;border-radius:8px;padding:10px 14px;font:600 14px 'DM Sans';cursor:pointer;display:inline-flex;gap:8px;align-items:center;justify-content:center}button:hover,button.active{border-color:#0a8d91;color:#087c80}button:disabled{opacity:.5;cursor:not-allowed}.primary{background:#087f84;color:white;border-color:#087f84}.primary:hover{background:#056b70;color:white}main{max-width:1180px;margin:auto;padding:48px 28px 76px}.hero{padding:82px 8% 74px;background:radial-gradient(circle at 86% 30%,#c8f0ec 0,transparent 28%),linear-gradient(120deg,#e7f5f4,#f6fafb);border-radius:24px}.eyebrow{font-size:11px;letter-spacing:1.4px;font-weight:700;color:#087f84}.hero h1,h1{font:800 clamp(35px,5vw,64px)/1.12 Manrope;margin:16px 0;color:#102e42}.hero p{font-size:18px;line-height:1.6;max-width:620px;color:#536c7d}.buttons{display:flex;gap:12px;margin-top:28px}.workflow{margin:46px 0;display:flex;align-items:center;justify-content:space-between;gap:10px}.workflow h2{position:absolute;transform:translateY(-58px);font:700 22px Manrope}.workflow div{text-align:center;font-weight:700}.workflow span{display:block;margin:auto auto 10px;width:34px;height:34px;line-height:34px;border-radius:50%;background:#d9f3f1;color:#087f84}.workflow b{color:#76a4b1}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cards article,.metrics article,.panel{background:white;border:1px solid #dce7ec;border-radius:15px;padding:22px;box-shadow:0 6px 20px #173a4a09}.cards svg{color:#078e8e}.cards h3{margin:12px 0 5px;font:700 17px Manrope}.cards p,.sub{color:#617786;line-height:1.5}.diagnose{max-width:780px;margin:auto;text-align:center}.diagnose h1{font-size:42px}.drop{margin:32px 0 16px;min-height:195px;border:2px dashed #9fc5cc;border-radius:16px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:#3b6575;cursor:pointer}.drop input{display:none}.drop small{color:#7994a0}.preview{max-width:250px;max-height:220px;border-radius:12px;margin:0 auto 16px;display:block}.analyze{margin:8px auto}.loading{margin:22px;background:#e8f5f4;padding:13px;border-radius:9px;font-size:13px;color:#276774}.alert,.disclaimer{margin:20px 0;padding:15px;text-align:left;background:#fff5df;border-left:4px solid #eaa62f;border-radius:7px;color:#6e5220}.alert svg{vertical-align:middle}.result{margin-top:38px;text-align:left;background:#fff;border:1px solid #d9e5e9;padding:28px;border-radius:18px}.result-top{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid #e2eaed;padding-bottom:20px}.result h2{font:800 26px Manrope;margin:7px 0}.uncertain{color:#ae5e00}.confidence{text-align:right}.confidence small{display:block;color:#687e89}.confidence strong{font:800 31px Manrope;color:#087f84}.prob{margin:15px 0}.prob label{display:flex;justify-content:space-between;font-size:13px;font-weight:700}.prob i{display:block;height:10px;margin-top:6px;background:#e2ebef;border-radius:4px;overflow:hidden}.prob em{display:block;height:100%;background:#079a97}.images{display:grid;grid-template-columns:2fr 1fr;gap:28px;margin-top:30px}.images img{width:100%;max-height:450px;object-fit:contain;background:#111;border-radius:10px}.tabs{display:flex;gap:8px;margin-bottom:10px}.tabs button{padding:7px 11px;font-size:12px}.images aside{background:#f4f8f9;padding:17px;border-radius:11px}.images aside h3{margin-top:0}.ok{color:#127c67}.warn{color:#a36700}.images svg{width:16px;vertical-align:middle}.images small{color:#617784}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:28px 0}.metrics strong{display:block;margin-top:10px;font:700 20px Manrope}.panel{margin-top:22px}.panel input{width:100%;accent-color:#087f84}.about{max-width:820px}.about h1{font-size:45px}.about h3{margin-top:30px;font:700 20px Manrope}.about p{line-height:1.7;color:#4c6677}footer{background:#103245;color:#dcebf0;padding:24px max(5vw,28px);font-size:12px;line-height:1.55}.mobile{display:none}@media(max-width:700px){header{height:64px}nav{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;padding:14px;flex-direction:column;border-bottom:1px solid #ddd}nav.open{display:flex}nav button{text-align:left;justify-content:start;border:0}.mobile{display:flex;padding:7px}.brand small{display:none}main{padding:30px 18px 50px}.hero{padding:54px 28px}.hero h1{font-size:38px}.workflow{overflow:auto;justify-content:start;padding-top:42px}.workflow b{font-size:0}.workflow b:after{content:'→';font-size:16px}.workflow div{min-width:82px;font-size:12px}.cards,.metrics,.images{grid-template-columns:1fr}.result-top{flex-direction:column}.confidence{text-align:left}.buttons{flex-direction:column}.diagnose h1{font-size:35px}}
+/* Research model output */
+.findings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
+.finding{background:#f5f9fa;border:1px solid #dce7ec;border-radius:10px;padding:15px}
+.finding-title{display:flex;justify-content:space-between;gap:10px;margin-bottom:8px}
+.finding-title span{font-weight:700;color:#087f84}
+.finding small{display:block;color:#617786;line-height:1.45;margin-top:8px}
+.probbar{height:9px;background:#e2ebef;border-radius:8px;overflow:hidden}
+.probbar i{height:100%;display:block;background:#079a97}
+.eval-table{overflow:auto;background:#fff;border:1px solid #dce7ec;border-radius:12px;margin:22px 0}
+.eval-table table{border-collapse:collapse;width:100%;min-width:740px}
+.eval-table th,.eval-table td{text-align:left;padding:13px;border-bottom:1px solid #e5edef;font-size:14px}
+.eval-table th{background:#eff7f7;color:#17475c}
+.confidence strong{font-size:18px}
+@media(max-width:700px){.findings{grid-template-columns:1fr}.finding-title{font-size:14px}}
+.patient-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0;text-align:left}
+.patient-fields label{display:flex;flex-direction:column;gap:6px;color:#36596b;font-size:13px;font-weight:600}
+.patient-fields input,.patient-fields select{width:100%;height:40px;min-height:40px;max-height:40px;resize:none;padding:8px 10px;border:1px solid #cbd9e1;border-radius:7px;background:#fff;color:#102b3f;font:400 14px 'DM Sans'}
+.patient-fields input:focus,.patient-fields select:focus{outline:2px solid #78c8c3;outline-offset:1px}
+@media(max-width:700px){.patient-fields{grid-template-columns:1fr}}
+.history-page{min-height:45vh}
+.history-header{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:24px}
+.history-header h1{font-size:42px}
+.history-actions{display:flex;flex-wrap:wrap;gap:6px;min-width:290px}
+.history-actions button{padding:7px 9px;font-size:12px}
+.history-actions svg,.danger-button svg{width:15px;height:15px}
+.danger-button{color:#a53636;border-color:#e1b5b5}
+.danger-button:hover{color:#8e2020;border-color:#c86666}
+.history-subid{display:block;color:#728894;margin-top:3px}
+.empty-history{display:flex;min-height:240px;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#fff;border:1px dashed #b9ccd4;border-radius:14px;color:#627986}
+.empty-history svg{width:32px;height:32px;color:#078f91}
+.empty-history h2{margin-bottom:0;color:#15384b}
+.history-images{grid-template-columns:1fr 1fr}
+.history-images>div{min-width:0}
+.history-images img{max-height:420px}
+.empty-image{min-height:180px;display:grid;place-items:center;background:#f4f8f9;border-radius:10px;color:#657c89;padding:20px;text-align:center}
+.history-detail-top{margin-top:20px}
+.history-detail-top .confidence strong{font-size:14px;overflow-wrap:anywhere}
+.history-chart{display:grid;gap:12px;background:#f5f9fa;border:1px solid #dce7ec;border-radius:12px;padding:18px}
+.history-chart-row{display:grid;grid-template-columns:150px minmax(100px,1fr) 55px;gap:12px;align-items:center;font-size:13px}
+.history-chart-row strong{text-align:right;color:#087f84}
+.history-chart-row .probbar{margin:0}
+@media(max-width:700px){.history-header{align-items:flex-start;flex-direction:column}.history-header h1{font-size:35px}.history-actions{min-width:0}.history-images{grid-template-columns:1fr}.history-chart-row{grid-template-columns:105px minmax(60px,1fr) 48px;gap:8px;font-size:11px}}
+/* Keep the research notice visible while scrolling without covering the page. */
+body{padding-bottom:92px}
+footer{position:fixed;left:0;right:0;bottom:0;z-index:20;max-height:30vh;overflow-y:auto;padding:16px max(5vw,28px);box-shadow:0 -4px 18px #102b3f22}
+@media(max-width:700px){body{padding-bottom:132px}footer{padding:12px 18px;font-size:11px;line-height:1.45}}
+/* Keep the site navigation visible at the top during page scroll. */
+header{position:fixed;top:0;left:0;right:0;width:100%;z-index:30}
+body{padding-top:76px}
+@media(max-width:700px){body{padding-top:64px}}
+/* Prevent document-level horizontal scrolling from making the page wiggle. */
+html,body,#root{max-width:100%;overflow-x:clip}
+body{overscroll-behavior-x:none}
+@media(max-width:700px){.eval-table{max-width:100%;overflow-x:auto}.result,.images,.result-top{min-width:0}}
+
+/* Keep the history heading and controls in place; scroll only the records table. */
+body:has(.history-page){height:100dvh;overflow:hidden}
+.history-page{height:calc(100dvh - 76px - 92px - 48px - 76px);min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.history-header{flex:0 0 auto}
+.history-page>.alert,.history-page>p{flex:0 0 auto}
+.history-page>.eval-table{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;margin:0}
+.history-page>.eval-table thead th{position:sticky;top:0;z-index:1}
+.history-page>.empty-history{flex:1 1 auto;min-height:0}
+@media(max-width:700px){.history-page{height:calc(100dvh - 64px - 132px - 30px - 50px)}}
+
+/* Stop the history table from widening the page on narrow screens. */
+html,body,#root{width:100%;overflow-x:hidden}
+.history-page,.history-page>*{min-width:0}
+.history-page .eval-table{overflow-x:hidden;overflow-y:auto}
+.history-page .eval-table table{width:100%;min-width:0;table-layout:fixed}
+.history-page .eval-table th,.history-page .eval-table td{overflow-wrap:anywhere}
+.history-page .history-actions{min-width:0;max-width:100%}
+
+/* Preserve the table's natural column widths; contain any narrow-screen scroll in the list. */
+.history-page .eval-table{overflow:auto}
+.history-page .eval-table table{min-width:740px;table-layout:auto}
+.history-page .eval-table th,.history-page .eval-table td{overflow-wrap:normal;word-break:normal}
+.history-page .history-actions{min-width:290px;max-width:none}
+
+/* Center the history columns and keep the date column slightly inset from the left. */
+.history-page .eval-table{overflow-x:hidden;overflow-y:auto}
+.history-page .eval-table th,.history-page .eval-table td{text-align:center}
+.history-page .eval-table th:first-child,.history-page .eval-table td:first-child{text-align:left;padding-left:8px}
+.history-page .history-actions{justify-content:center}
+@media(max-width:800px){
+  .history-page .eval-table table{min-width:0;table-layout:fixed}
+  .history-page .eval-table th,.history-page .eval-table td{overflow-wrap:anywhere}
+  .history-page .history-actions{min-width:0;justify-content:center}
+}
+
+/* Keep the history table header above its rows and the patient search fixed above the list. */
+.history-page>.history-search{flex:0 1 153px;width:153px;max-width:100%;min-width:0;box-sizing:border-box;display:grid;gap:6px;margin:0 0 14px 2mm}
+.history-search label{font-size:13px;font-weight:700;color:#36596b}
+.history-search input{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;height:42px;min-height:42px;max-height:42px;resize:none;padding:9px 12px;border:1px solid #cbd9e1;border-radius:8px;background:#fff;color:#102b3f;font:400 14px 'DM Sans'}
+.history-search input:focus{outline:2px solid #78c8c3;outline-offset:1px}
+.history-page>.eval-table{position:relative}
+.history-page>.eval-table table{border-collapse:separate;border-spacing:0}
+.history-page>.eval-table thead th{position:sticky;top:0;z-index:5;background:#eff7f7}
+.history-no-results{flex:1 1 auto;min-height:0}
+@media(max-width:700px){.history-page>.history-search{width:100%}}
+
+/* Pin the whole History view between the fixed site bars; only its record list scrolls. */
+body:has(.history-page){height:100dvh;overflow:hidden}
+main:has(.history-page){display:flex;flex-direction:column;width:100%;height:100%;min-height:0;margin:0 auto;padding:32px 28px 24px;overflow:hidden}
+.history-page{flex:1 1 auto;width:100%;height:100%;min-height:0;overflow:hidden}
+.history-page>.eval-table{flex:1 1 auto;min-height:0;max-height:100%;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain}
+.history-page>.eval-table table{border-collapse:separate;border-spacing:0}
+.history-page>.eval-table thead th{position:sticky;top:0;z-index:20;height:58px;vertical-align:middle;background:#eff7f7;box-shadow:0 1px 0 #dce7ec}
+@media(max-width:700px){main:has(.history-page){padding:30px 18px 50px}}

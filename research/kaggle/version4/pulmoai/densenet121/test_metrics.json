@@ -1,0 +1,140 @@
+{
+  "per_finding": {
+    "Pneumothorax": {
+      "threshold": 0.82,
+      "positive_count": 619,
+      "negative_count": 10656,
+      "auroc": 0.8813387044152392,
+      "auprc": 0.3981326448266631,
+      "brier_score": 0.11302588682055911,
+      "expected_calibration_error_10_bins": 0.19199730290244532,
+      "sensitivity": 0.5024232633279483,
+      "specificity": 0.9527027027027027,
+      "precision": 0.3815950920245399,
+      "recall": 0.5024232633279483,
+      "f1": 0.43375174337517436,
+      "confusion_matrix": {
+        "tn": 10152,
+        "fp": 504,
+        "fn": 308,
+        "tp": 311
+      }
+    },
+    "Pleural Effusion": {
+      "threshold": 0.6399999999999999,
+      "positive_count": 1470,
+      "negative_count": 9805,
+      "auroc": 0.8778087675661799,
+      "auprc": 0.5377419988159552,
+      "brier_score": 0.12772400075114645,
+      "expected_calibration_error_10_bins": 0.16985642089514671,
+      "sensitivity": 0.6639455782312925,
+      "specificity": 0.8895461499235084,
+      "precision": 0.4740165128703254,
+      "recall": 0.6639455782312925,
+      "f1": 0.5531311986398413,
+      "confusion_matrix": {
+        "tn": 8722,
+        "fp": 1083,
+        "fn": 494,
+        "tp": 976
+      }
+    },
+    "Cardiomegaly": {
+      "threshold": 0.7899999999999999,
+      "positive_count": 276,
+      "negative_count": 10999,
+      "auroc": 0.9013849743916114,
+      "auprc": 0.2839915355826778,
+      "brier_score": 0.06350346457670417,
+      "expected_calibration_error_10_bins": 0.11613288262004069,
+      "sensitivity": 0.4673913043478261,
+      "specificity": 0.9712701154650423,
+      "precision": 0.2898876404494382,
+      "recall": 0.4673913043478261,
+      "f1": 0.3578363384188627,
+      "confusion_matrix": {
+        "tn": 10683,
+        "fp": 316,
+        "fn": 147,
+        "tp": 129
+      }
+    },
+    "Atelectasis": {
+      "threshold": 0.59,
+      "positive_count": 1122,
+      "negative_count": 10153,
+      "auroc": 0.7917513557718423,
+      "auprc": 0.3170567944458454,
+      "brier_score": 0.13751588839766243,
+      "expected_calibration_error_10_bins": 0.18685005925182757,
+      "sensitivity": 0.4536541889483066,
+      "specificity": 0.8731409435634788,
+      "precision": 0.2832498608792432,
+      "recall": 0.4536541889483066,
+      "f1": 0.3487495717711545,
+      "confusion_matrix": {
+        "tn": 8865,
+        "fp": 1288,
+        "fn": 613,
+        "tp": 509
+      }
+    },
+    "Pulmonary Edema": {
+      "threshold": 0.83,
+      "positive_count": 269,
+      "negative_count": 11006,
+      "auroc": 0.8938183093101634,
+      "auprc": 0.18625921910336,
+      "brier_score": 0.1178710494546417,
+      "expected_calibration_error_10_bins": 0.19070545372406553,
+      "sensitivity": 0.4795539033457249,
+      "specificity": 0.9463928766127567,
+      "precision": 0.17941585535465926,
+      "recall": 0.4795539033457249,
+      "f1": 0.2611336032388664,
+      "confusion_matrix": {
+        "tn": 10416,
+        "fp": 590,
+        "fn": 140,
+        "tp": 129
+      }
+    }
+  },
+  "macro_auroc": 0.8692204222910073,
+  "macro_auprc": 0.3446364385549003,
+  "macro_precision": 0.3216329923156412,
+  "macro_recall": 0.5133936476402197,
+  "macro_f1": 0.3909204910887799,
+  "micro_precision": 0.3520137103684661,
+  "micro_recall": 0.5468583599574015,
+  "micro_f1": 0.4283182149932228,
+  "model_name": "densenet121",
+  "patient_bootstrap_auroc_95ci": {
+    "Pneumothorax": {
+      "low_95": 0.8489371630297066,
+      "high_95": 0.9047330693344122,
+      "valid_replicates": 100
+    },
+    "Pleural Effusion": {
+      "low_95": 0.8668432670962136,
+      "high_95": 0.8923751256569826,
+      "valid_replicates": 100
+    },
+    "Cardiomegaly": {
+      "low_95": 0.8747456452849163,
+      "high_95": 0.9225333347627492,
+      "valid_replicates": 100
+    },
+    "Atelectasis": {
+      "low_95": 0.7709375258901959,
+      "high_95": 0.8041532771383503,
+      "valid_replicates": 100
+    },
+    "Pulmonary Edema": {
+      "low_95": 0.8755658946465329,
+      "high_95": 0.9130801842591095,
+      "valid_replicates": 100
+    }
+  }
+}
